@@ -1,14 +1,18 @@
+<p align="center">
+
+  <a href="README_VI.md"><img src="https://img.shields.io/badge/Tiếng_Việt-0078D7?style=flat&logo=googletranslate&logoColor=white" alt="Tiếng Việt"></a>
+
+  <a href="README.md"><img src="https://img.shields.io/badge/English-25D366?style=flat&logo=whatsapp&logoColor=white" alt="English"></a>
+
+</p>
+
+<br>
+
 # 🕵️‍♂️ Mật Danh Bò Bía (3D Game)
 
 **Mật Danh Bò Bía** is a unique 3D detective role-playing game developed on the **Unity Editor 6000.4.6f1** platform. The game is set in a characteristic Vietnamese working-class neighborhood, where players take on the role of a street vendor selling "Bò bía" (spring rolls) to investigate cases, gather hidden clues, and solve complex mysteries.
 
 <img width="1672" height="941" alt="Bo_Bia_Agent_Thumbnail" src="https://github.com/user-attachments/assets/464d6ce5-a5eb-4e05-921a-06f5762a5158" />
-
----
-
-This README is available in **English** (default) and **Vietnamese**.
-
-**To view the Vietnamese version**, please check: [README.vi.md](./README.vi.md)
 
 ---
 

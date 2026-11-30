@@ -1,14 +1,18 @@
+<p align="center">
+
+  <a href="README_VI.md"><img src="https://img.shields.io/badge/Tiếng_Việt-0078D7?style=flat&logo=googletranslate&logoColor=white" alt="Tiếng Việt"></a>
+
+  <a href="README.md"><img src="https://img.shields.io/badge/English-25D366?style=flat&logo=whatsapp&logoColor=white" alt="English"></a>
+
+</p>
+
+<br>
+
 # 🕵️‍♂️ Mật Danh Bò Bía (Game 3D)
 
 **Mật Danh Bò Bía** là một dự án game nhập vai trinh thám 3D độc đáo được phát triển trên nền tảng **Unity Editor 6000.4.6f1**. Game lấy bối cảnh một khu phố lao động đặc trưng của Việt Nam, nơi người chơi sẽ hóa thân thành anh bán Bò bía lề đường để thực hiện các nhiệm vụ điều tra, thu thập manh mối ngầm và phá giải các vụ án phức tạp.
 
 <img width="1672" height="941" alt="Bo_Bia_Agent_Thumbnail" src="https://github.com/user-attachments/assets/464d6ce5-a5eb-4e05-921a-06f5762a5158" />
-
----
-
-README này cũng có sẵn bằng tiếng **Anh** (mặc định) và **Việt Nam**.
-
-**Để xem phiên bản tiếng Anh**, vui lòng kiểm tra: [README.md](./README.md)
 
 ---
 

@@ -1,12 +1,11 @@
 <p align="center">
-
-  <a href="README_VI.md"><img src="https://img.shields.io/badge/Tiếng_Việt-0078D7?style=flat&logo=googletranslate&logoColor=white" alt="Tiếng Việt"></a>
-
-  <a href="README.md"><img src="https://img.shields.io/badge/English-25D366?style=flat&logo=whatsapp&logoColor=white" alt="English"></a>
-
+  <a href="README_VI.md">
+    <img src="https://img.shields.io/badge/README-README_VI.md-blue?style=flat-square" alt="Tiếng Việt">
+  </a>
+  <a href="README.md">
+    <img src="https://img.shields.io/badge/README-README.md-green?style=flat-square" alt="English">
+  </a>
 </p>
-
-<br>
 
 # 🕵️‍♂️ Mật Danh Bò Bía (3D Game)
 
